@@ -4,87 +4,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Careers — Origin Antares® Incorp.</title>
+    <title>Careers — Origin Antares</title>
+    <meta name="description" content="Careers at Origin Antares® Incorp. — engineering roles, internships, and fellowships across satellites, propulsion, avionics, and space education.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="css/styles.css">
 </head>
 
-<body>
+<body class="fs-unmask-airo-app-builder">
     <div id="app" class="fs-unmask-airo-app-builder">
         <div class="min-h-screen bg-background flex flex-col">
             <svg width="0" height="0" aria-hidden="true" style="position: absolute;">
                 <defs>
                     <filter id="lg-filter" x="-10%" y="-10%" width="120%" height="120%">
-                        <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="5" result="noise">
-                        </feTurbulence>
-                        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.5" xChannelSelector="R"
-                            yChannelSelector="G"></feDisplacementMap>
+                        <feTurbulence type="fractalNoise" baseFrequency="0.7" numOctaves="2" seed="5" result="noise"></feTurbulence>
+                        <feDisplacementMap in="SourceGraphic" in2="noise" scale="2.5" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
                     </filter>
                 </defs>
             </svg>
 
-            <!-- Header -->
-            <header class="fixed top-0 left-0 right-0 z-50"
-                style="transition: background 0.45s, backdrop-filter 0.45s, box-shadow 0.45s, border-color 0.45s; background: transparent; backdrop-filter: none; border-bottom: 1px solid transparent; box-shadow: none;">
-                <div class="absolute top-0 left-0 right-0 h-px pointer-events-none"
-                    style="opacity: 0; transition: opacity 0.45s; background: linear-gradient(90deg, transparent 0%, hsl(var(--oa-glass-border)/0.35) 40%, hsl(var(--oa-glass-border)/0.2) 60%, transparent 100%);">
+            <header class="fixed top-0 left-0 right-0 z-50" style="transition: background 0.45s, backdrop-filter 0.45s, box-shadow 0.45s, border-color 0.45s; background: transparent; backdrop-filter: none; border-bottom: 1px solid transparent; box-shadow: none;">
+                <div class="absolute top-0 left-0 right-0 h-px pointer-events-none" style="opacity: 0; transition: opacity 0.45s; background: linear-gradient(90deg, transparent 0%, hsl(var(--oa-glass-border)/0.35) 40%, hsl(var(--oa-glass-border)/0.2) 60%, transparent 100%);"></div>
+
+                <!-- Satellite overlay block matching research.html indexing -->
+                <div class="absolute pointer-events-none" style="top: 8px; left: 50%; transform: translateX(-50%); transition: top 0.5s cubic-bezier(0.22, 1, 0.36, 1), left 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1); z-index: 10;">
+                    <div class="pointer-events-none select-none" style="filter: drop-shadow(rgba(255, 255, 255, 0.6) 0px 0px 8px); will-change: transform; opacity: 0.4; transform: none;">
+                        <svg width="72" height="54" viewBox="0 0 72 54" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <defs>
+                                <radialGradient id="ns-plume" cx="0%" cy="50%" r="100%">
+                                    <stop offset="0%" stop-color="rgba(255,255,255,0.95)"></stop>
+                                    <stop offset="55%" stop-color="rgba(255,255,255,0.45)"></stop>
+                                    <stop offset="100%" stop-color="rgba(255,255,255,0)"></stop>
+                                </radialGradient>
+                                <radialGradient id="ns-body" cx="50%" cy="0%" r="100%">
+                                    <stop offset="0%" stop-color="rgba(255,255,255,0.13)"></stop>
+                                    <stop offset="100%" stop-color="rgba(255,255,255,0)"></stop>
+                                </radialGradient>
+                                <filter id="ns-glow" x="-40%" y="-40%" width="180%" height="180%">
+                                    <feGaussianBlur stdDeviation="1.6" result="blur"></feGaussianBlur>
+                                    <feMerge>
+                                        <feMergeNode in="blur"></feMergeNode>
+                                        <feMergeNode in="SourceGraphic"></feMergeNode>
+                                    </feMerge>
+                                </filter>
+                            </defs>
+                            <path d="M 4 44 Q 36 52 68 44" stroke="rgba(255,255,255,0.14)" stroke-width="1" fill="none" stroke-dasharray="3 5" opacity="0"></path>
+                            <g opacity="0">
+                                <ellipse cx="57" cy="27" ry="3.8" fill="url(#ns-plume)" rx="3" opacity="0"></ellipse>
+                                <ellipse cx="60" cy="27" rx="2.4" ry="1.5" fill="rgba(255,255,255,0.7)" opacity="0.65"></ellipse>
+                                <circle cx="62" cy="27" r="1.1" fill="rgba(255,255,255,0.9)" opacity="0.9"></circle>
+                            </g>
+                            <g style="transform-origin: 50% 50%; transform: none; transform-box: fill-box;">
+                                <rect x="2" y="21" width="18" height="12" rx="1.2" fill="hsl(var(--oa-secondary))" stroke="rgba(255,255,255,0.5)" stroke-width="0.9"></rect>
+                                <rect x="4" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <rect x="7.5" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <rect x="11" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <rect x="14.5" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <line x1="2" y1="27" x2="20" y2="27" stroke="rgba(255,255,255,0.22)" stroke-width="0.5"></line>
+                            </g>
+                            <g style="transform-origin: 50% 50%; transform: none; transform-box: fill-box;">
+                                <rect x="52" y="21" width="18" height="12" rx="1.2" fill="hsl(var(--oa-secondary))" stroke="rgba(255,255,255,0.5)" stroke-width="0.9"></rect>
+                                <rect x="54" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <rect x="57.5" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <rect x="61" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <rect x="64.5" y="22.5" width="2" height="9" rx="0.4" fill="rgba(255,255,255,0.22)"></rect>
+                                <line x1="52" y1="27" x2="70" y2="27" stroke="rgba(255,255,255,0.22)" stroke-width="0.5"></line>
+                            </g>
+                            <rect x="20" y="19" width="32" height="16" rx="2.5" fill="hsl(var(--oa-secondary))" stroke="rgba(255,255,255,0.68)" stroke-width="1.1"></rect>
+                            <line x1="30" y1="19" x2="30" y2="35" stroke="rgba(255,255,255,0.18)" stroke-width="0.6"></line>
+                            <line x1="42" y1="19" x2="42" y2="35" stroke="rgba(255,255,255,0.18)" stroke-width="0.6"></line>
+                            <rect x="20" y="19" width="32" height="4" rx="2.5" fill="url(#ns-body)"></rect>
+                            <rect x="52" y="23" width="7" height="8" rx="1.2" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.55)" stroke-width="0.9"></rect>
+                            <line x1="55.5" y1="23" x2="55.5" y2="31" stroke="rgba(255,255,255,0.2)" stroke-width="0.5"></line>
+                            <line x1="36" y1="19" x2="36" y2="11" stroke="rgba(255,255,255,0.75)" stroke-width="0.9"></line>
+                            <path d="M 33 11 Q 36 8.5 39 11" stroke="rgba(255,255,255,0.7)" stroke-width="0.9" fill="none"></path>
+                            <circle cx="36" cy="10" r="1.4" fill="rgba(255,255,255,0.95)" filter="url(#ns-glow)" opacity="0.75"></circle>
+                            <circle cx="24" cy="23" r="1.3" fill="hsl(var(--oa-gold))" opacity="0.9"></circle>
+                            <circle cx="24" cy="31" r="1.1" fill="rgba(255,255,255,0.9)" opacity="0.9"></circle>
+                        </svg>
+                    </div>
                 </div>
-                <div
-                    style="display: flex; justify-content: flex-start; padding-left: 2.5rem; padding-top: 0.75rem; padding-bottom: 0px; transition: padding 0.5s cubic-bezier(0.22, 1, 0.36, 1);">
+
+                <!-- Logo wrapper -->
+                <div style="display: flex; justify-content: flex-start; padding-left: 2.5rem; padding-top: 0.75rem; padding-bottom: 0px; transition: padding 0.5s cubic-bezier(0.22, 1, 0.36, 1);">
                     <a class="flex items-center" href="index.html">
-                        <img alt="Origin Antares" class="block h-auto w-auto object-contain" width="440" height="120"
-                            src="assets/images/images-logo-horizontal.png"
-                            style="max-height: 180px; max-width: 640px; min-width: 0px; transition: max-height 0.5s cubic-bezier(0.22, 1, 0.36, 1), max-width 0.5s cubic-bezier(0.22, 1, 0.36, 1); filter: none; height: 252px; width: auto;"
-                            data-airo-logo-corrected="square">
+                        <img alt="Origin Antares" class="block h-auto w-auto object-contain" width="440" height="120" src="assets/images/images-logo-horizontal.png" style="max-height: 180px; max-width: 640px; min-width: 0px; transition: max-height 0.5s cubic-bezier(0.22, 1, 0.36, 1), max-width 0.5s cubic-bezier(0.22, 1, 0.36, 1); filter: none; height: 252px; width: auto;" data-airo-logo-corrected="square">
                     </a>
                 </div>
-                <div class="flex items-center px-6 lg:px-10"
-                    style="justify-content: flex-end; padding-bottom: 0px; min-height: 56px; margin-top: -120px; transition: padding-bottom 0.4s, min-height 0.4s, margin-top 0.4s; position: relative;">
-                    <div class="relative flex items-center gap-1 px-3 py-2 rounded-full"
-                        style="background: hsl(var(--oa-glass-bg)/0.06); backdrop-filter: blur(20px) saturate(160%); border: 1px solid hsl(var(--oa-glass-border)/0.11); box-shadow: inset 0 1px 0 hsl(var(--oa-glass-border)/0.13), 0 4px 24px hsl(var(--oa-bg)/0.3);">
+
+                <!-- Nav pill -->
+                <div class="flex items-center px-6 lg:px-10" style="justify-content: flex-end; padding-bottom: 0px; min-height: 56px; margin-top: -120px; transition: padding-bottom 0.4s, min-height 0.4s, margin-top 0.4s; position: relative;">
+                    <div class="relative flex items-center gap-1 px-3 py-2 rounded-full" style="background: hsl(var(--oa-glass-bg)/0.06); backdrop-filter: blur(20px) saturate(160%); border: 1px solid hsl(var(--oa-glass-border)/0.11); box-shadow: inset 0 1px 0 hsl(var(--oa-glass-border)/0.13), 0 4px 24px hsl(var(--oa-bg)/0.3);">
                         <nav aria-label="Main navigation" class="hidden md:flex items-center gap-1">
-                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150"
-                                href="index.html"
-                                style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">Home</a>
-                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150"
-                                href="about.html"
-                                style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">About
-                                Us</a>
-                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150"
-                                href="defence.html"
-                                style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">Defence</a>
-                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150"
-                                href="stellarsat.html"
-                                style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">StellarSat</a>
-                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150"
-                                href="products.html"
-                                style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">Products</a>
+                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150" href="index.html" style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">Home</a>
+                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150" href="about.html" style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">About Us</a>
+                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150" href="defence.html" style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">Defence</a>
+                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150" href="stellarsat.html" style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">StellarSat</a>
+                            <a class="relative z-10 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150" href="products.html" style="font-family: var(--font-sans); color: hsl(var(--oa-glass-bg)/0.72); border-bottom: 1px solid transparent;">Products</a>
                             <div class="relative z-10">
-                                <button
-                                    class="flex items-center gap-1 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150"
-                                    aria-expanded="false" aria-haspopup="true"
-                                    style="font-family: var(--font-sans); color: hsl(var(--oa-cyan)); background: none; border-top-width: medium; border-right-width: medium; border-bottom: 1px solid hsl(var(--oa-glass-border)/0.5); border-left-width: medium; border-top-style: none; border-right-style: none; border-left-style: none; border-top-color: currentcolor; border-right-color: currentcolor; border-left-color: currentcolor; border-image: none; cursor: pointer;">More<span
-                                        style="display: flex; transform: none;"><svg xmlns="http://www.w3.org/2000/svg"
-                                            width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
-                                            stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
-                                            class="lucide lucide-chevron-down">
+                                <button class="flex items-center gap-1 px-4 py-1.5 text-sm tracking-widest font-medium transition-colors duration-150" aria-expanded="false" aria-haspopup="true" style="font-family: var(--font-sans); color: hsl(var(--oa-cyan)); background: none; border-top-width: medium; border-right-width: medium; border-bottom: 1px solid hsl(var(--oa-glass-border)/0.5); border-left-width: medium; border-top-style: none; border-right-style: none; border-left-style: none; border-top-color: currentcolor; border-right-color: currentcolor; border-left-color: currentcolor; border-image: none; cursor: pointer;">
+                                    More
+                                    <span style="display: flex; transform: none;">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-chevron-down">
                                             <path d="m6 9 6 6 6-6"></path>
-                                        </svg></span></button>
+                                        </svg>
+                                    </span>
+                                </button>
                             </div>
                         </nav>
-                        <div class="hidden md:block w-px h-5 mx-2 rounded-full shrink-0"
-                            style="background: hsl(var(--oa-glass-border)/0.13);"></div>
-                        <a class="hidden md:inline-flex items-center px-5 py-1.5 text-sm font-semibold tracking-widest rounded-full shrink-0 transition-all duration-200"
-                            href="contact.html"
-                            style="font-family: var(--font-sans); color: hsl(var(--oa-cyan)); background: hsl(var(--oa-glass-bg)/0.1); border: 1px solid hsl(var(--oa-glass-border)/0.25); box-shadow: 0 0 10px hsl(var(--oa-glass-bg)/0.06);">CONTACT</a>
+                        <div class="hidden md:block w-px h-5 mx-2 rounded-full shrink-0" style="background: hsl(var(--oa-glass-border)/0.13);"></div>
+                        <a class="hidden md:inline-flex items-center px-5 py-1.5 text-sm font-semibold tracking-widest rounded-full shrink-0 transition-all duration-200" href="contact.html" style="font-family: var(--font-sans); color: hsl(var(--oa-cyan)); background: hsl(var(--oa-glass-bg)/0.1); border: 1px solid hsl(var(--oa-glass-border)/0.25); box-shadow: 0 0 10px hsl(var(--oa-glass-bg)/0.06);">CONTACT</a>
                         <button class="md:hidden text-white p-1.5 z-10" aria-label="Open menu">
-                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="lucide lucide-menu">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-menu">
                                 <line x1="4" x2="20" y1="12" y2="12"></line>
                                 <line x1="4" x2="20" y1="6" y2="6"></line>
                                 <line x1="4" x2="20" y1="18" y2="18"></line>
@@ -94,358 +126,142 @@
                 </div>
             </header>
 
-            <main>
-                <!-- Hero Section (matches about.html) -->
-                <section class="relative min-h-[70vh] flex items-center justify-center overflow-hidden"
-                    style="background: hsl(var(--oa-bg));">
-                    <div class="absolute inset-0 pointer-events-none"
-                        style="background: linear-gradient(to bottom, hsl(var(--oa-bg)/0.75) 0%, hsl(var(--oa-bg)/0.5) 50%, hsl(var(--oa-bg)) 100%);">
+            <main style="background: hsl(var(--oa-bg));">
+                <!-- Hero (research.html style) -->
+                <section class="relative min-h-[60vh] flex items-center overflow-hidden">
+                    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+                        <div class="absolute rounded-full bg-white" style="width: 2px; height: 2px; opacity: 0.08; top: 13%; left: 7%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.16; top: 50%; left: 68%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.24; top: 87%; left: 29%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.3; top: 24%; left: 90%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.18; top: 61%; left: 51%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 2px; height: 2px; opacity: 0.26; top: 35%; left: 73%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.12; top: 72%; left: 34%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.28; top: 20%; left: 78%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.15; top: 44%; left: 19%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 2px; height: 2px; opacity: 0.22; top: 82%; left: 84%;"></div>
                     </div>
-                    <div class="absolute inset-0 pointer-events-none opacity-[0.03]" aria-hidden="true"
-                        style="background-image: linear-gradient(hsl(var(--oa-cyan)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--oa-cyan)) 1px, transparent 1px); background-size: 80px 80px;">
-                    </div>
-                    <div class="relative z-10 text-center max-w-4xl mx-auto px-6 pt-44 pb-24">
-                        <p class="text-xs tracking-[0.35em] font-semibold mb-4"
-                            style="color: hsl(var(--oa-cyan)); font-family: var(--font-sans); opacity: 1;">
-                            CAREERS
-                        </p>
-                        <h1 class="font-heading text-4xl md:text-6xl font-bold text-white leading-tight mb-6"
-                            style="opacity: 1;">
-                            Build What Reaches Orbit
-                        </h1>
-                        <p class="text-lg text-white/70 max-w-2xl mx-auto leading-relaxed"
-                            style="font-family: var(--font-sans); opacity: 1;">
-                            Join Origin Antares® Incorp. across satellite systems, propulsion, RF hardware, mission
-                            operations, and space education.
-                        </p>
-                        <div class="mt-14 flex flex-col items-center gap-2" style="opacity: 1;">
-                            <span class="text-xs tracking-widest text-white/30"
-                                style="font-family: var(--font-sans);">SCROLL</span>
-                            <div class="w-px h-10 bg-gradient-to-b from-white/40 to-transparent"></div>
-                        </div>
+                    <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse 60% 50% at 50% 40%, hsl(var(--oa-cyan)/0.05), transparent);"></div>
+                    <div class="relative max-w-7xl mx-auto px-6 lg:px-10 pt-40 pb-20 text-center">
+                        <p class="text-sm font-medium tracking-widest uppercase mb-4" style="white-space: pre-line; color: hsl(var(--oa-gold)); opacity: 1;">Careers</p>
+                        <h1 class="text-5xl md:text-7xl font-bold mb-6 leading-tight" style="white-space: pre-line; font-family: var(--font-heading); color: hsl(var(--oa-cyan)); opacity: 1; transform: none;">Build What Reaches Orbit</h1>
+                        <p class="text-lg md:text-xl text-muted-foreground max-w-2xl mx-auto leading-relaxed" style="white-space: pre-line; opacity: 1; transform: none;">Join Origin Antares® Incorp. across satellite systems, propulsion, RF hardware, mission operations, and space education.</p>
                     </div>
                 </section>
 
-                <!-- Open Roles (oa-deep background, corner-bracket cards) -->
-                <section class="py-xxl relative overflow-hidden" style="background: hsl(var(--oa-deep));">
-                    <div class="max-w-6xl mx-auto px-6 lg:px-10">
-                        <p class="text-xs tracking-[0.35em] font-semibold mb-3 flex items-center gap-2"
-                            style="color: hsl(var(--oa-cyan)); font-family: var(--font-sans); opacity: 1;">
-                            <span class="inline-block w-6 h-px" style="background: hsl(var(--oa-cyan));"></span>
-                            <span>OPEN POSITIONS</span>
-                        </p>
-                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-white mb-12" style="opacity: 1;">
-                            Open Roles & Internships
-                        </h2>
+                <!-- Open Roles Section (research.html py-20 starfield layout) -->
+                <section class="relative py-20 overflow-hidden" style="background: hsl(var(--oa-bg));">
+                    <div class="absolute inset-0 pointer-events-none" aria-hidden="true">
+                        <div class="absolute rounded-full bg-white" style="width: 2px; height: 2px; opacity: 0.08; top: 14%; left: 11%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.18; top: 48%; left: 76%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 1px; height: 1px; opacity: 0.25; top: 81%; left: 32%;"></div>
+                        <div class="absolute rounded-full bg-white" style="width: 2px; height: 2px; opacity: 0.14; top: 29%; left: 91%;"></div>
+                    </div>
+                    <div class="relative max-w-7xl mx-auto px-6 lg:px-10">
+                        <div class="flex flex-wrap gap-2 mb-12" role="group" aria-label="Filter by career track">
+                            <button type="button" class="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200" style="background: hsl(var(--oa-cyan)); color: hsl(var(--background)); border: 1px solid hsl(var(--oa-cyan));">All Roles</button>
+                            <button type="button" class="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200" style="background: hsl(var(--secondary)/0.7); color: hsl(var(--muted-foreground)); border: 1px solid hsl(var(--oa-cyan)/0.12);">Engineering</button>
+                            <button type="button" class="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200" style="background: hsl(var(--secondary)/0.7); color: hsl(var(--muted-foreground)); border: 1px solid hsl(var(--oa-cyan)/0.12);">Manufacturing & AIT</button>
+                            <button type="button" class="px-4 py-2 rounded-full text-sm font-medium transition-all duration-200" style="background: hsl(var(--secondary)/0.7); color: hsl(var(--muted-foreground)); border: 1px solid hsl(var(--oa-cyan)/0.12);">Education Wing</button>
+                        </div>
 
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                            <!-- Role 1 -->
-                            <article class="relative p-8 border flex flex-col justify-between"
-                                style="border-color: hsl(var(--oa-border-cyan)); background: hsl(var(--oa-bg)); opacity: 1;">
-                                <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2"
-                                    style="border-color: hsl(var(--oa-cyan));"></div>
-                                <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2"
-                                    style="border-color: hsl(var(--oa-cyan));"></div>
-                                <div>
-                                    <p class="text-xs tracking-[0.25em] font-semibold mb-3 uppercase"
-                                        style="color: hsl(var(--oa-gold)); font-family: var(--font-mono);">
-                                        Full-Time · Spacecraft Engineering
-                                    </p>
-                                    <h3 class="font-heading text-xl font-bold text-white mb-4">
-                                        Satellite Systems Engineer
-                                    </h3>
-                                    <p class="text-white/60 leading-relaxed text-sm mb-6"
-                                        style="font-family: var(--font-sans);">
-                                        Own end-to-end CubeSat and micro-satellite bus architecture, subsystem
-                                        interfaces, link budgets, and mission validation workflows.
-                                    </p>
+                        <div class="space-y-6">
+                            <article class="rounded-2xl p-8 border" style="background: hsl(var(--secondary)/0.6); border-color: hsl(var(--oa-cyan)/0.12); opacity: 1; transform: none;">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex flex-wrap gap-2 mb-3">
+                                            <span class="text-xs font-medium px-3 py-1 rounded-full" style="background: hsl(var(--oa-gold)/0.12); color: hsl(var(--oa-gold));">Engineering</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">Full-Time</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">Hybrid / Lab</span>
+                                        </div>
+                                        <h2 class="text-xl font-bold mb-2" style="font-family: var(--font-heading); color: hsl(var(--oa-cyan));">Satellite Systems Engineer</h2>
+                                        <p class="text-sm text-muted-foreground">CubeSat & StellarSat Programmes</p>
+                                    </div>
+                                    <a href="contact.html" class="flex items-center gap-1.5 text-xs font-medium px-4 py-2 rounded-full border transition-all duration-200 hover:bg-white/5" style="border-color: hsl(var(--oa-cyan)/0.3); color: hsl(var(--oa-cyan));">Apply →</a>
                                 </div>
-                                <div class="pt-4 border-t flex items-center justify-between"
-                                    style="border-color: hsl(var(--oa-border-cyan));">
-                                    <span class="text-xs text-white/40"
-                                        style="font-family: var(--font-mono);">Hybrid / Hardware Lab</span>
-                                    <a href="contact.html"
-                                        class="text-xs font-heading tracking-widest text-white hover:text-white/70 transition-colors">
-                                        APPLY →
-                                    </a>
-                                </div>
+                                <p class="text-sm text-muted-foreground leading-relaxed border-t pt-4" style="border-color: hsl(var(--oa-cyan)/0.08);">
+                                    <span class="font-medium" style="color: hsl(var(--foreground));">Scope: </span>Own end-to-end CubeSat and micro-satellite bus architecture, subsystem interfaces, link budgets, and mission validation workflows.
+                                </p>
                             </article>
 
-                            <!-- Role 2 -->
-                            <article class="relative p-8 border flex flex-col justify-between"
-                                style="border-color: hsl(var(--oa-border-cyan)); background: hsl(var(--oa-bg)); opacity: 1;">
-                                <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2"
-                                    style="border-color: hsl(var(--oa-cyan)/0.6);"></div>
-                                <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2"
-                                    style="border-color: hsl(var(--oa-cyan)/0.6);"></div>
-                                <div>
-                                    <p class="text-xs tracking-[0.25em] font-semibold mb-3 uppercase"
-                                        style="color: hsl(var(--oa-gold)); font-family: var(--font-mono);">
-                                        Full-Time · Mechanical & Structural
-                                    </p>
-                                    <h3 class="font-heading text-xl font-bold text-white mb-4">
-                                        Satellite Design Engineer
-                                    </h3>
-                                    <p class="text-white/60 leading-relaxed text-sm mb-6"
-                                        style="font-family: var(--font-sans);">
-                                        Develop precision mechanical structures, thermal interfaces, and deployment
-                                        assemblies for orbital and suborbital platforms.
-                                    </p>
+                            <article class="rounded-2xl p-8 border" style="background: hsl(var(--secondary)/0.6); border-color: hsl(var(--oa-cyan)/0.12); opacity: 1; transform: none;">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex flex-wrap gap-2 mb-3">
+                                            <span class="text-xs font-medium px-3 py-1 rounded-full" style="background: hsl(var(--oa-gold)/0.12); color: hsl(var(--oa-gold));">Engineering</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">Full-Time</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">CAD & FEA</span>
+                                        </div>
+                                        <h2 class="text-xl font-bold mb-2" style="font-family: var(--font-heading); color: hsl(var(--oa-cyan));">Satellite Design Engineer</h2>
+                                        <p class="text-sm text-muted-foreground">Structural & Propulsion Hardware</p>
+                                    </div>
+                                    <a href="contact.html" class="flex items-center gap-1.5 text-xs font-medium px-4 py-2 rounded-full border transition-all duration-200 hover:bg-white/5" style="border-color: hsl(var(--oa-cyan)/0.3); color: hsl(var(--oa-cyan));">Apply →</a>
                                 </div>
-                                <div class="pt-4 border-t flex items-center justify-between"
-                                    style="border-color: hsl(var(--oa-border-cyan));">
-                                    <span class="text-xs text-white/40"
-                                        style="font-family: var(--font-mono);">CAD, FEA & Prototyping</span>
-                                    <a href="contact.html"
-                                        class="text-xs font-heading tracking-widest text-white hover:text-white/70 transition-colors">
-                                        APPLY →
-                                    </a>
-                                </div>
+                                <p class="text-sm text-muted-foreground leading-relaxed border-t pt-4" style="border-color: hsl(var(--oa-cyan)/0.08);">
+                                    <span class="font-medium" style="color: hsl(var(--foreground));">Scope: </span>Develop precision mechanical structures, thermal interfaces, and deployment assemblies for orbital and suborbital platforms.
+                                </p>
                             </article>
 
-                            <!-- Role 3 -->
-                            <article class="relative p-8 border flex flex-col justify-between"
-                                style="border-color: hsl(var(--oa-border-cyan)); background: hsl(var(--oa-bg)); opacity: 1;">
-                                <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2"
-                                    style="border-color: hsl(var(--oa-cyan)/0.6);"></div>
-                                <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2"
-                                    style="border-color: hsl(var(--oa-cyan)/0.6);"></div>
-                                <div>
-                                    <p class="text-xs tracking-[0.25em] font-semibold mb-3 uppercase"
-                                        style="color: hsl(var(--oa-gold)); font-family: var(--font-mono);">
-                                        Full-Time · Manufacturing & AIT
-                                    </p>
-                                    <h3 class="font-heading text-xl font-bold text-white mb-4">
-                                        Satellite Production Director
-                                    </h3>
-                                    <p class="text-white/60 leading-relaxed text-sm mb-6"
-                                        style="font-family: var(--font-sans);">
-                                        Lead assembly, integration, and testing (AIT), supply-chain readiness, and
-                                        quality assurance across satellite builds.
-                                    </p>
+                            <article class="rounded-2xl p-8 border" style="background: hsl(var(--secondary)/0.6); border-color: hsl(var(--oa-cyan)/0.12); opacity: 1; transform: none;">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex flex-wrap gap-2 mb-3">
+                                            <span class="text-xs font-medium px-3 py-1 rounded-full" style="background: hsl(var(--oa-gold)/0.12); color: hsl(var(--oa-gold));">Manufacturing & AIT</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">Leadership</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">On-Site</span>
+                                        </div>
+                                        <h2 class="text-xl font-bold mb-2" style="font-family: var(--font-heading); color: hsl(var(--oa-cyan));">Satellite Production Director</h2>
+                                        <p class="text-sm text-muted-foreground">Assembly, Integration & Testing</p>
+                                    </div>
+                                    <a href="contact.html" class="flex items-center gap-1.5 text-xs font-medium px-4 py-2 rounded-full border transition-all duration-200 hover:bg-white/5" style="border-color: hsl(var(--oa-cyan)/0.3); color: hsl(var(--oa-cyan));">Apply →</a>
                                 </div>
-                                <div class="pt-4 border-t flex items-center justify-between"
-                                    style="border-color: hsl(var(--oa-border-cyan));">
-                                    <span class="text-xs text-white/40"
-                                        style="font-family: var(--font-mono);">Production & Quality</span>
-                                    <a href="contact.html"
-                                        class="text-xs font-heading tracking-widest text-white hover:text-white/70 transition-colors">
-                                        APPLY →
-                                    </a>
-                                </div>
+                                <p class="text-sm text-muted-foreground leading-relaxed border-t pt-4" style="border-color: hsl(var(--oa-cyan)/0.08);">
+                                    <span class="font-medium" style="color: hsl(var(--foreground));">Scope: </span>Lead assembly, integration, and testing (AIT), supply-chain readiness, and quality assurance across satellite builds.
+                                </p>
                             </article>
 
-                            <!-- Role 4 -->
-                            <article class="relative p-8 border flex flex-col justify-between"
-                                style="border-color: hsl(var(--oa-gold)/0.35); background: hsl(var(--oa-bg)); opacity: 1;">
-                                <div class="absolute top-0 left-0 w-8 h-8 border-t-2 border-l-2"
-                                    style="border-color: hsl(var(--oa-gold));"></div>
-                                <div class="absolute bottom-0 right-0 w-8 h-8 border-b-2 border-r-2"
-                                    style="border-color: hsl(var(--oa-gold));"></div>
-                                <div>
-                                    <p class="text-xs tracking-[0.25em] font-semibold mb-3 uppercase"
-                                        style="color: hsl(var(--oa-gold)); font-family: var(--font-mono);">
-                                        Internship · Education Wing
-                                    </p>
-                                    <h3 class="font-heading text-xl font-bold text-white mb-4">
-                                        Aerospace & Space Outreach Fellow
-                                    </h3>
-                                    <p class="text-white/60 leading-relaxed text-sm mb-6"
-                                        style="font-family: var(--font-sans);">
-                                        Support technical workshops, bootcamps, certified courses, and educational
-                                        curriculum with the Origin Antares Education Wing.
-                                    </p>
+                            <article class="rounded-2xl p-8 border" style="background: hsl(var(--secondary)/0.6); border-color: hsl(var(--oa-cyan)/0.12); opacity: 1; transform: none;">
+                                <div class="flex flex-wrap items-start justify-between gap-4 mb-4">
+                                    <div class="flex-1 min-w-0">
+                                        <div class="flex flex-wrap gap-2 mb-3">
+                                            <span class="text-xs font-medium px-3 py-1 rounded-full" style="background: hsl(var(--oa-gold)/0.12); color: hsl(var(--oa-gold));">Education Wing</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">Internship</span>
+                                            <span class="text-xs text-muted-foreground px-3 py-1 rounded-full" style="background: hsl(var(--oa-cyan)/0.06);">Remote / Cohort</span>
+                                        </div>
+                                        <h2 class="text-xl font-bold mb-2" style="font-family: var(--font-heading); color: hsl(var(--oa-cyan));">Aerospace & Space Outreach Fellow</h2>
+                                        <p class="text-sm text-muted-foreground">Workshops, Bootcamps & Curriculum</p>
+                                    </div>
+                                    <a href="contact.html" class="flex items-center gap-1.5 text-xs font-medium px-4 py-2 rounded-full border transition-all duration-200 hover:bg-white/5" style="border-color: hsl(var(--oa-cyan)/0.3); color: hsl(var(--oa-cyan));">Apply →</a>
                                 </div>
-                                <div class="pt-4 border-t flex items-center justify-between"
-                                    style="border-color: hsl(var(--oa-border-cyan));">
-                                    <span class="text-xs text-white/40"
-                                        style="font-family: var(--font-mono);">Remote / Cohort-Based</span>
-                                    <a href="contact.html"
-                                        class="text-xs font-heading tracking-widest text-white hover:text-white/70 transition-colors">
-                                        APPLY →
-                                    </a>
-                                </div>
+                                <p class="text-sm text-muted-foreground leading-relaxed border-t pt-4" style="border-color: hsl(var(--oa-cyan)/0.08);">
+                                    <span class="font-medium" style="color: hsl(var(--foreground));">Scope: </span>Support technical workshops, bootcamps, certified courses, and educational curriculum with the Origin Antares Education Wing.
+                                </p>
                             </article>
                         </div>
                     </div>
                 </section>
 
-                <!-- Why Join Us (oa-bg with 80px grid overlay) -->
-                <section class="py-xxl relative overflow-hidden" style="background: hsl(var(--oa-bg));">
-                    <div class="absolute inset-0 pointer-events-none opacity-[0.03]" aria-hidden="true"
-                        style="background-image: linear-gradient(hsl(var(--oa-cyan)) 1px, transparent 1px), linear-gradient(90deg, hsl(var(--oa-cyan)) 1px, transparent 1px); background-size: 80px 80px;">
-                    </div>
-                    <div class="max-w-5xl mx-auto px-6 lg:px-10 relative">
-                        <p class="text-xs tracking-[0.35em] font-semibold mb-3 flex items-center gap-2"
-                            style="color: hsl(var(--oa-cyan)); font-family: var(--font-sans); opacity: 1;">
-                            <span class="inline-block w-6 h-px" style="background: hsl(var(--oa-cyan));"></span>
-                            <span>WHY JOIN US</span>
-                        </p>
-                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-white mb-12" style="opacity: 1;">
-                            Why Origin Antares® Incorp.
-                        </h2>
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                            <div class="relative pl-5 border-l"
-                                style="border-color: hsl(var(--oa-cyan)/0.25); opacity: 1;">
-                                <span
-                                    class="absolute -left-[5px] top-1 w-2.5 h-2.5 rounded-full border-2 border-white/60 bg-black"></span>
-                                <h3 class="font-heading text-sm font-bold text-white mb-2 tracking-wide">
-                                    01 · Real Hardware Ownership
-                                </h3>
-                                <p class="text-white/60 leading-relaxed text-sm" style="font-family: var(--font-sans);">
-                                    Work directly on CubeSat platforms, RF payloads, propulsion modules, and mission
-                                    deliverables from concept to flight.
-                                </p>
-                            </div>
-                            <div class="relative pl-5 border-l"
-                                style="border-color: hsl(var(--oa-cyan)/0.25); opacity: 1;">
-                                <span
-                                    class="absolute -left-[5px] top-1 w-2.5 h-2.5 rounded-full border-2 border-white/60 bg-black"></span>
-                                <h3 class="font-heading text-sm font-bold text-white mb-2 tracking-wide">
-                                    02 · Education & Mentorship
-                                </h3>
-                                <p class="text-white/60 leading-relaxed text-sm" style="font-family: var(--font-sans);">
-                                    Help train emerging aerospace engineers through bootcamps, masterclasses, and
-                                    technical outreach across India.
-                                </p>
-                            </div>
-                            <div class="relative pl-5 border-l"
-                                style="border-color: hsl(var(--oa-cyan)/0.25); opacity: 1;">
-                                <span
-                                    class="absolute -left-[5px] top-1 w-2.5 h-2.5 rounded-full border-2 border-white/60 bg-black"></span>
-                                <h3 class="font-heading text-sm font-bold text-white mb-2 tracking-wide">
-                                    03 · Sovereign Space Frontier
-                                </h3>
-                                <p class="text-white/60 leading-relaxed text-sm" style="font-family: var(--font-sans);">
-                                    Contribute to indigenous satellite systems built in India for commercial, defence,
-                                    and scientific research missions.
-                                </p>
-                            </div>
+                <!-- CTA (research.html py-24 style) -->
+                <section class="relative py-24 overflow-hidden" style="background: hsl(var(--oa-bg));">
+                    <div class="absolute inset-0 pointer-events-none" style="background: radial-gradient(ellipse 60% 60% at 50% 50%, hsl(var(--oa-cyan)/0.05), transparent);"></div>
+                    <div class="relative max-w-3xl mx-auto px-6 text-center">
+                        <h2 class="text-3xl md:text-4xl font-bold mb-4" style="white-space: pre-line; font-family: var(--font-heading); color: hsl(var(--oa-cyan)); opacity: 1;">Collaborate on Missions</h2>
+                        <p class="text-muted-foreground mb-8" style="white-space: pre-line; opacity: 1;">Send your resume, portfolio, or research profile to missioncontrol@originantares.in or reach out through our contact page.</p>
+                        <div style="opacity: 1;">
+                            <a class="inline-block px-10 py-4 rounded-full font-semibold transition-all duration-200" href="contact.html" style="background: hsl(var(--oa-cyan)); color: hsl(var(--background)); box-shadow: 0 0 32px hsl(var(--oa-cyan)/0.35);">Submit a Profile</a>
                         </div>
-                    </div>
-                </section>
-
-                <!-- CTA Section (matches about.html) -->
-                <section class="py-xxl text-center relative overflow-hidden" style="background: hsl(var(--oa-deep));">
-                    <div class="absolute inset-0 pointer-events-none opacity-[0.04]" aria-hidden="true"
-                        style="background-image: radial-gradient(ellipse at 50% 0%, hsl(var(--oa-cyan)) 0%, transparent 70%);">
-                    </div>
-                    <div class="max-w-2xl mx-auto px-6 relative z-10">
-                        <p class="text-xs tracking-[0.35em] font-semibold mb-4"
-                            style="color: hsl(var(--oa-cyan)); font-family: var(--font-sans); opacity: 1;">
-                            GENERAL APPLICATION
-                        </p>
-                        <h2 class="font-heading text-3xl md:text-4xl font-bold text-white mb-6" style="opacity: 1;">
-                            Don't See Your Exact Role?
-                        </h2>
-                        <p class="text-white/55 mb-10 leading-relaxed"
-                            style="font-family: var(--font-sans); opacity: 1;">
-                            Send your portfolio, resume, or research profile to missioncontrol@originantares.in or reach
-                            out through our contact page.
-                        </p>
-                        <a href="contact.html"
-                            class="inline-flex items-center gap-3 px-10 py-4 font-heading text-sm font-bold tracking-widest text-black transition-all duration-200"
-                            style="background: hsl(var(--oa-cyan)); opacity: 1;">
-                            GET IN TOUCH
-                            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
-                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
-                                stroke-linejoin="round" class="lucide lucide-chevron-right w-4 h-4">
-                                <path d="m9 18 6-6-6-6"></path>
-                            </svg>
-                        </a>
                     </div>
                 </section>
             </main>
 
-            <!-- Footer -->
             <footer class="relative overflow-hidden bg-background border-t border-primary/12">
                 <div class="relative max-w-7xl mx-auto px-6 lg:px-10 py-16">
-                    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12">
-                        <div class="lg:col-span-2">
-                            <a class="flex items-center gap-3 mb-5" href="index.html">
-                                <div class="relative w-9 h-9">
-                                    <svg viewBox="0 0 36 36" class="w-9 h-9 absolute inset-0 oa-orbit-spin">
-                                        <ellipse cx="18" cy="18" rx="16" ry="7" fill="none" stroke="hsl(var(--oa-cyan))"
-                                            stroke-width="1" stroke-dasharray="4 3" opacity="0.7"></ellipse>
-                                        <circle cx="18" cy="11" r="2.5" fill="hsl(var(--oa-cyan))" opacity="0.9">
-                                        </circle>
-                                    </svg>
-                                    <div class="absolute inset-0 flex items-center justify-center">
-                                        <div class="w-3 h-3 rounded-full"
-                                            style="background: hsl(var(--oa-cyan)); box-shadow: 0 0 10px hsl(var(--oa-cyan));">
-                                        </div>
-                                    </div>
-                                </div>
-                                <div>
-                                    <div class="font-heading text-white text-sm font-bold tracking-widest leading-none">
-                                        ORIGIN ANTARES® INCORP.</div>
-                                </div>
-                            </a>
-                            <p class="text-sm leading-relaxed mb-6 text-white/55 max-w-[280px]"
-                                style="font-family: var(--font-sans);">Engineering India's frontier in space technology.
-                                Precision satellites and components for commercial, defense, and research missions.</p>
-                            <div class="flex items-center gap-1 text-xs tracking-widest text-white/30"
-                                style="font-family: var(--font-mono);">
-                                <span class="text-primary/60">◆</span><span>INDIA · SPACE · TECHNOLOGY</span>
-                            </div>
-                        </div>
-                        <div>
-                            <h3 class="text-xs font-bold tracking-[0.25em] mb-5 text-primary"
-                                style="font-family: var(--font-heading);">SOLUTIONS</h3>
-                            <ul class="flex flex-col gap-3">
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="stellarsat.html" style="font-family: var(--font-sans);">StellarSat</a>
-                                </li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="defence.html" style="font-family: var(--font-sans);">Defence</a></li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="products.html" style="font-family: var(--font-sans);">Our Products</a>
-                                </li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="capabilities.html" style="font-family: var(--font-sans);">Capabilities</a>
-                                </li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h3 class="text-xs font-bold tracking-[0.25em] mb-5 text-primary"
-                                style="font-family: var(--font-heading);">COMPANY</h3>
-                            <ul class="flex flex-col gap-3">
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="about.html" style="font-family: var(--font-sans);">About Us</a></li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="research.html" style="font-family: var(--font-sans);">Research Journal</a>
-                                </li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="education.html" style="font-family: var(--font-sans);">Education Wing</a>
-                                </li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="events.html" style="font-family: var(--font-sans);">Events</a></li>
-                            </ul>
-                        </div>
-                        <div>
-                            <h3 class="text-xs font-bold tracking-[0.25em] mb-5 text-primary"
-                                style="font-family: var(--font-heading);">CONNECT</h3>
-                            <ul class="flex flex-col gap-3">
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="contact.html" style="font-family: var(--font-sans);">Contact Us</a></li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="contact.html" style="font-family: var(--font-sans);">Partnerships</a></li>
-                                <li><a class="text-sm transition-colors duration-200 hover:text-white text-white/50"
-                                        href="careers.html" style="font-family: var(--font-sans);">Careers</a></li>
-                            </ul>
-                        </div>
-                    </div>
-                    <div
-                        class="mt-14 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 border-t border-primary/8">
-                        <p class="text-xs tracking-widest text-white/25" style="font-family: var(--font-mono);">© 2026
-                            ORIGIN ANTARES® Incorp. · ALL RIGHTS RESERVED</p>
+                    <div class="mt-4 pt-6 flex flex-col md:flex-row items-center justify-between gap-4 border-t border-primary/8">
+                        <p class="text-xs tracking-widest text-white/25" style="font-family: var(--font-mono);">© 2026 ORIGIN ANTARES · ALL RIGHTS RESERVED</p>
                         <div class="flex items-center gap-6">
-                            <a class="text-xs tracking-widest transition-colors hover:text-white text-white/25" href="#"
-                                style="font-family: var(--font-mono);">PRIVACY</a>
-                            <a class="text-xs tracking-widest transition-colors hover:text-white text-white/25" href="#"
-                                style="font-family: var(--font-mono);">TERMS</a>
-                            <span class="text-xs tracking-widest text-primary/40"
-                                style="font-family: var(--font-mono);">MADE IN INDIA</span>
+                            <a class="text-xs tracking-widest transition-colors hover:text-white text-white/25" href="privacy.html" style="font-family: var(--font-mono);">PRIVACY</a>
+                            <a class="text-xs tracking-widest transition-colors hover:text-white text-white/25" href="terms.html" style="font-family: var(--font-mono);">TERMS</a>
+                            <span class="text-xs tracking-widest text-primary/40" style="font-family: var(--font-mono);">MADE IN INDIA</span>
                         </div>
                     </div>
                 </div>
